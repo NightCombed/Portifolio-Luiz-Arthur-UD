@@ -1,0 +1,83 @@
+@page {
+  size: A4 portrait;
+  margin: 14mm 15mm;
+}
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+    font-size: 10pt !important;
+    line-height: 1.48 !important;
+  }
+
+  /* Hide non-printable navigation and interactive-only UI chrome */
+  .site-header,
+  .skip-link,
+  .no-print,
+  .resume-toolbar,
+  .project-figure__zoom,
+  .lightbox-backdrop,
+  .hero-actions {
+    display: none !important;
+  }
+
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .section {
+    padding-block: 10mm !important;
+    border-top: 1px solid #d6d3ca !important;
+  }
+
+  .section--hero {
+    padding-top: 0 !important;
+    border-top: none !important;
+  }
+
+  /* Ensure ALL 3 PDI horizons and all 6 goals print completely */
+  .pdi-panel,
+  .pdi-panel.is-active,
+  .pdi-panel--hidden {
+    display: block !important;
+    animation: none !important;
+    padding-top: 6mm !important;
+    padding-bottom: 6mm !important;
+    border-bottom: 1px solid #d6d3ca !important;
+    break-inside: avoid;
+  }
+
+  .pdi-panel:last-child {
+    border-bottom: none !important;
+  }
+
+  .project-entry,
+  .resume-sheet,
+  .resume-skills-split,
+  .essay-layout {
+    break-inside: avoid-page;
+  }
+
+  .project-figure {
+    break-inside: avoid;
+  }
+
+  .site-footer {
+    background: #ffffff !important;
+    color: #111111 !important;
+    border-top: 1.5pt solid #111111 !important;
+    padding-block: 6mm !important;
+  }
+
+  .site-footer__quote,
+  .site-footer__meta {
+    color: #474641 !important;
+  }
+}

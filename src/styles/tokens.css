@@ -1,0 +1,35 @@
+:root {
+  /* Strict Editorial Palette: Black, Graphite, White, Off-White, Gray, Orange */
+  --bg-paper: #f7f6f2;
+  --bg-surface: #ffffff;
+  --bg-subtle: #edeae2;
+  --bg-dark: #111111;
+
+  --ink-primary: #0f0f0d;
+  --ink-body: #232320;
+  --ink-secondary: #474641;
+  --ink-muted: #5c5b55;
+  --ink-inverse: #f7f6f2;
+
+  --border-hairline: #d6d3ca;
+  --border-medium: #a8a499;
+  --border-strong: #111111;
+
+  --accent-orange: #e85012;
+  --accent-orange-hover: #c53d07;
+  --accent-orange-tint: #fdf0ea;
+
+  /* Typography: Expressive Display + Crisp Readable Sans + Sparse Mono Accent */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout & Spacing */
+  --container-max: 1180px;
+  --gutter: clamp(1.25rem, 4vw, 3.25rem);
+  --section-space: clamp(4.75rem, 8.5vw, 8rem);
+  --nav-height: 64px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
