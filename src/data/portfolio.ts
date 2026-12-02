@@ -72,7 +72,7 @@ export const LULIE_PROJECT = {
   ],
   architectureImage: {
     id: 'lulie-arquitetura',
-    src: '/evidencias/evidencia-02-lulie-arquitetura.jpg',
+    src: './evidencias/evidencia-02-lulie-arquitetura.jpg',
     alt: 'Diagrama técnico da arquitetura da Lulie AI mostrando infraestrutura local, Hermes Agent, roteamento de IA, memória persistente e integrações.',
     caption:
       'Diagrama da arquitetura da Lulie AI, destacando infraestrutura local em Android/Linux, orquestração pelo Hermes Agent, roteamento via 9Router e memória persistente.',
@@ -90,7 +90,7 @@ export const LULIE_PROJECT = {
   ],
   interactionImage: {
     id: 'lulie-interacao',
-    src: '/evidencias/evidencia-01-lulie-interacao.jpg',
+    src: './evidencias/evidencia-01-lulie-interacao.jpg',
     alt: 'Captura de tela de conversa no Telegram em que a Lulie AI confirma a geração automatizada do ticket de alimentação estudantil.',
     caption:
       'Interação real no Telegram durante a geração automatizada do ticket de alimentação estudantil.',
@@ -112,7 +112,7 @@ export const SCALIUS_PROJECT = {
   images: [
     {
       id: 'scalius-apresentacao',
-      src: '/evidencias/evidencia-03-scalius-apresentacao.jpg',
+      src: './evidencias/evidencia-03-scalius-apresentacao.jpg',
       alt: 'Captura da landing page do Scalius apresentando a proposta de vitrine online completa, catálogo, gestão de pedidos e integrações.',
       caption:
         'Primeira captura da landing page do Scalius, exibindo a proposta de vitrine digital e gestão para lojistas.',
@@ -122,7 +122,7 @@ export const SCALIUS_PROJECT = {
     },
     {
       id: 'scalius-interface',
-      src: '/evidencias/evidencia-04-scalius-interface.jpg',
+      src: './evidencias/evidencia-04-scalius-interface.jpg',
       alt: 'Segunda captura da landing page do Scalius exibindo modelos móveis de vitrines personalizadas para diferentes lojas.',
       caption:
         'Segunda captura da landing page do Scalius, mostrando modelos móveis de vitrines personalizadas.',
@@ -153,7 +153,7 @@ export const RESUME = {
     email: 'luixlima2010p@gmail.com',
     emailHref: 'mailto:luixlima2010p@gmail.com',
   },
-  pdfDownloadPath: '/curriculo-luiz-arthur-silva-lima.pdf',
+  pdfDownloadPath: './curriculo-luiz-arthur-silva-lima.pdf',
   pdfDownloadFilename: 'Curriculo-Luiz-Arthur-Silva-Lima.pdf',
   objective:
     'Desenvolver conhecimentos e experiências nas áreas de tecnologia, desenvolvimento de software e inovação, participando de projetos que envolvam resolução de problemas, aprendizagem prática e criação de soluções.',
@@ -272,13 +272,13 @@ export const PDI_HORIZONS: PdiHorizon[] = [
       },
       {
         label: 'Meta 2',
-        title: 'Portfólio consistente e preparo universitário',
+        title: 'Portfólio consistente e transição pós-Ensino Médio',
         description:
-          'Estruturar um portfólio consistente de projetos reais e preparar-me com solidez para ingressar no curso de Ciência da Computação.',
+          'Estruturar um portfólio consistente de projetos reais e preparar-me com solidez para ingressar em Ciência da Computação, já reunindo base técnica para atuar em empresas ou empreender após a conclusão do Ensino Médio.',
         skills:
           'Matemática aplicada à computação; inglês técnico e comunicação; comunicação e apresentação de projetos.',
         action:
-          'Documentar decisões técnicas e aprendizados dos projetos ao longo dos três anos, conciliando a prática técnica com rotina de estudos voltada aos processos seletivos.',
+          'Documentar decisões técnicas e aprendizados dos projetos ao longo dos três anos, conciliando a prática técnica com a preparação para processos seletivos e oportunidades iniciais de trabalho ou empreendedorismo.',
       },
     ],
   },
@@ -290,22 +290,22 @@ export const PDI_HORIZONS: PdiHorizon[] = [
     goals: [
       {
         label: 'Meta 1',
-        title: 'Graduação em Computação e pesquisa em IA',
+        title: 'Aprofundamento na graduação e pesquisa em IA',
         description:
-          'Buscar ingresso em Ciência da Computação, tendo a UFT como possibilidade de interesse, participar de grupos de pesquisa e aprofundar inteligência artificial e Machine Learning.',
+          'Buscar ingresso em Ciência da Computação, tendo a UFT como possibilidade de interesse, aprofundar a formação ao longo da graduação em grupos de pesquisa e consolidar estudos em inteligência artificial e Machine Learning.',
         skills:
           'Matemática aplicada à computação; pesquisa científica; inglês técnico e comunicação.',
         action:
-          'Fortalecer a base matemática e estatística desde o início da graduação e engajar-me em projetos universitários de iniciação científica e desenvolvimento aplicado.',
+          'Fortalecer a base matemática e estatística desde o início da graduação, cursar disciplinas e leituras avançadas e engajar-me em projetos universitários de iniciação científica e desenvolvimento aplicado.',
       },
       {
         label: 'Meta 2',
-        title: 'Produtos, empreendedorismo e pós-graduação',
+        title: 'Atuação em empresas, empreendedorismo e pós-graduação',
         description:
-          'Continuar desenvolvendo produtos e iniciativas empreendedoras, além de avaliar possibilidades de pós-graduação e pesquisa em instituições de referência.',
+          'Após o Ensino Médio, atuar profissionalmente em empresas ou empreender no desenvolvimento de produtos enquanto sigo construindo meus projetos, além de me preparar para possivelmente avançar para mestrado ou doutorado em universidades de maior prestígio.',
         skills: 'Programação e fundamentos da computação; comunicação e apresentação de projetos.',
         action:
-          'Aplicar rigor técnico na criação de soluções para problemas reais e construir um histórico acadêmico coerente ao longo da graduação.',
+          'Aplicar rigor técnico em experiências reais de mercado ou iniciativas próprias e construir, durante a graduação, um histórico consistente de projetos e pesquisa voltado à pós-graduação.',
       },
     ],
   },
